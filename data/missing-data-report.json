@@ -1,0 +1,316 @@
+{
+  "totalMotorcycles": 1006,
+  "familiesWithVerifiedImages": 353,
+  "totalLocalImagesDownloaded": 896,
+  "bikesWithVerifiedImages": 928,
+  "bikesUsingFallbackImage": 78,
+  "specificationsGapCounts": {
+    "missingPrice": 40,
+    "missingDisplacement": 105,
+    "missingPower": 111,
+    "missingMileage": 513,
+    "missingColors": 286
+  },
+  "sampleBikesNeedingManualPhotos": [
+    {
+      "id": 3,
+      "brand": "Ather",
+      "model": "450X",
+      "year": 2025
+    },
+    {
+      "id": 29,
+      "brand": "Hero",
+      "model": "Mavrick 440",
+      "year": 2025
+    },
+    {
+      "id": 32,
+      "brand": "Hero",
+      "model": "Xoom 110",
+      "year": 2025
+    },
+    {
+      "id": 37,
+      "brand": "Honda",
+      "model": "CB350RS",
+      "year": 2025
+    },
+    {
+      "id": 97,
+      "brand": "TVS",
+      "model": "iQube",
+      "year": 2025
+    },
+    {
+      "id": 103,
+      "brand": "Ultraviolette",
+      "model": "F77 Mach 2",
+      "year": 2025
+    },
+    {
+      "id": 111,
+      "brand": "Yezdi",
+      "model": "Adventure",
+      "year": 2025
+    },
+    {
+      "id": 112,
+      "brand": "Yezdi",
+      "model": "Roadster",
+      "year": 2025
+    },
+    {
+      "id": 113,
+      "brand": "Yezdi",
+      "model": "Scrambler",
+      "year": 2025
+    },
+    {
+      "id": 117,
+      "brand": "Aprilia",
+      "model": "Storm 125",
+      "year": 2023
+    },
+    {
+      "id": 144,
+      "brand": "CFMoto",
+      "model": "300NK",
+      "year": 2023
+    },
+    {
+      "id": 145,
+      "brand": "CFMoto",
+      "model": "650GT",
+      "year": 2023
+    },
+    {
+      "id": 146,
+      "brand": "CFMoto",
+      "model": "650MT",
+      "year": 2023
+    },
+    {
+      "id": 147,
+      "brand": "CFMoto",
+      "model": "650NK",
+      "year": 2023
+    },
+    {
+      "id": 164,
+      "brand": "Hero",
+      "model": "Destini 125 Xtec",
+      "year": 2023
+    },
+    {
+      "id": 185,
+      "brand": "Honda",
+      "model": "CB300F",
+      "year": 2023
+    },
+    {
+      "id": 187,
+      "brand": "Honda",
+      "model": "CB350RS",
+      "year": 2023
+    },
+    {
+      "id": 194,
+      "brand": "Honda",
+      "model": "Grazia",
+      "year": 2023
+    },
+    {
+      "id": 197,
+      "brand": "Honda",
+      "model": "Livo",
+      "year": 2023
+    },
+    {
+      "id": 264,
+      "brand": "TVS",
+      "model": "Ronin",
+      "year": 2023
+    },
+    {
+      "id": 271,
+      "brand": "Vespa",
+      "model": "Elegante 150",
+      "year": 2023
+    },
+    {
+      "id": 272,
+      "brand": "Vespa",
+      "model": "SXL 125",
+      "year": 2023
+    },
+    {
+      "id": 273,
+      "brand": "Vespa",
+      "model": "SXL 150",
+      "year": 2023
+    },
+    {
+      "id": 274,
+      "brand": "Vespa",
+      "model": "VXL 125",
+      "year": 2023
+    },
+    {
+      "id": 275,
+      "brand": "Vespa",
+      "model": "VXL 150",
+      "year": 2023
+    },
+    {
+      "id": 276,
+      "brand": "Vespa",
+      "model": "ZX 125",
+      "year": 2023
+    },
+    {
+      "id": 282,
+      "brand": "Yamaha",
+      "model": "FZ25",
+      "year": 2023
+    },
+    {
+      "id": 308,
+      "brand": "Honda",
+      "model": "4g",
+      "year": 2019
+    },
+    {
+      "id": 337,
+      "brand": "Vespa",
+      "model": "SXL 149",
+      "year": 2019
+    },
+    {
+      "id": 342,
+      "brand": "Yamaha",
+      "model": "FZ25",
+      "year": 2019
+    },
+    {
+      "id": 363,
+      "brand": "Bajaj",
+      "model": "V15",
+      "year": 2018
+    },
+    {
+      "id": 364,
+      "brand": "Bajaj",
+      "model": "V15",
+      "year": 2018
+    },
+    {
+      "id": 376,
+      "brand": "Hero",
+      "model": "Splender iSmart",
+      "year": 2018
+    },
+    {
+      "id": 377,
+      "brand": "Hero",
+      "model": "Splender Plus",
+      "year": 2018
+    },
+    {
+      "id": 394,
+      "brand": "Honda",
+      "model": "Grazia",
+      "year": 2018
+    },
+    {
+      "id": 395,
+      "brand": "Honda",
+      "model": "Livo",
+      "year": 2018
+    },
+    {
+      "id": 406,
+      "brand": "Royal Enfield",
+      "model": "Thunder 350",
+      "year": 2018
+    },
+    {
+      "id": 407,
+      "brand": "Royal Enfield",
+      "model": "Thunder 500",
+      "year": 2018
+    },
+    {
+      "id": 423,
+      "brand": "Vespa",
+      "model": "SXL 149",
+      "year": 2018
+    },
+    {
+      "id": 430,
+      "brand": "Yamaha",
+      "model": "FZ25",
+      "year": 2018
+    },
+    {
+      "id": 444,
+      "brand": "Bajaj",
+      "model": "V12",
+      "year": 2017
+    },
+    {
+      "id": 445,
+      "brand": "Bajaj",
+      "model": "V15",
+      "year": 2017
+    },
+    {
+      "id": 448,
+      "brand": "Hero",
+      "model": "Duet",
+      "year": 2017
+    },
+    {
+      "id": 456,
+      "brand": "Hero",
+      "model": "Splender iSmart",
+      "year": 2017
+    },
+    {
+      "id": 477,
+      "brand": "Honda",
+      "model": "Livo",
+      "year": 2017
+    },
+    {
+      "id": 492,
+      "brand": "Royal Enfield",
+      "model": "Thunder 500",
+      "year": 2017
+    },
+    {
+      "id": 509,
+      "brand": "Yamaha",
+      "model": "FZ25",
+      "year": 2017
+    },
+    {
+      "id": 524,
+      "brand": "Bajaj",
+      "model": "V15",
+      "year": 2016
+    },
+    {
+      "id": 525,
+      "brand": "Bajaj",
+      "model": "V15",
+      "year": 2016
+    },
+    {
+      "id": 528,
+      "brand": "Hero",
+      "model": "Duet",
+      "year": 2016
+    }
+  ]
+}

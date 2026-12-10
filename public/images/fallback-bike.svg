@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Motorcycle image unavailable</title>
+  <desc>Local fallback silhouette displayed when a verified motorcycle photograph is not yet available.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <g stroke="#374151" stroke-width="1" opacity="0.35">
+    <line x1="0" y1="380" x2="800" y2="380"/>
+    <line x1="80" y1="0" x2="80" y2="500"/>
+    <line x1="720" y1="0" x2="720" y2="500"/>
+  </g>
+  <g fill="none" stroke="url(#accent)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" transform="translate(155, 115)">
+    <circle cx="95" cy="195" r="58"/>
+    <circle cx="95" cy="195" r="20" stroke-width="6"/>
+    <circle cx="385" cy="195" r="58"/>
+    <circle cx="385" cy="195" r="20" stroke-width="6"/>
+    <path d="M95 195 L185 195 L255 118 L340 118 L385 195"/>
+    <path d="M185 195 L220 118 L155 108"/>
+    <path d="M315 72 L352 72 L385 195"/>
+    <path d="M210 118 C235 90, 290 90, 322 115"/>
+    <path d="M125 110 C155 100, 195 108, 225 122"/>
+  </g>
+  <text x="400" y="425" text-anchor="middle" fill="#e5e7eb" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="600">
+    Verified Photo Pending Collection
+  </text>
+  <text x="400" y="456" text-anchor="middle" fill="#9ca3af" font-family="system-ui, -apple-system, sans-serif" font-size="14">
+    Fallback Image • Local Self-Hosted Asset
+  </text>
+</svg>

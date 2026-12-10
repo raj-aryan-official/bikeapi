@@ -1,0 +1,27 @@
+[
+  {
+    "brand": "Royal Enfield",
+    "model": "Classic 650",
+    "year": 2026,
+    "category": "Cruiser",
+    "exShowroomPriceInr": null,
+    "displacementCc": 648,
+    "engineType": "Parallel-twin, 4-stroke, air-oil cooled",
+    "maxPower": null,
+    "maxTorque": null,
+    "mileageKmpl": null,
+    "topSpeedKmph": null,
+    "transmission": "6-speed manual",
+    "fuelTankCapacityLiters": null,
+    "kerbWeightKg": null,
+    "seatHeightMm": null,
+    "coolingSystem": "Air-Oil Cooled",
+    "brakingSystem": "Dual Channel ABS",
+    "abs": "Dual Channel ABS",
+    "availableColors": null,
+    "description": "Template example showing how unverified specifications remain null until confirmed from manufacturer brochures.",
+    "mainImage": "/images/fallback-bike.svg",
+    "galleryImages": [],
+    "dataSource": "Template Example (Not seeded in main DB)"
+  }
+]
